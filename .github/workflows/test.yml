@@ -29,7 +29,7 @@ jobs:
 
       # NOTE: keep the version in sync with GOLANGCI_LINT_VERSION in the Makefile
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.13.2
 
